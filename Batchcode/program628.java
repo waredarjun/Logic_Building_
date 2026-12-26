@@ -1,0 +1,13 @@
+import java.io.*;
+
+class program628
+{
+    public static void main(String A[])
+    {
+        File fobj = new File("LB.txt");
+
+        System.out.println(fobj.exists());
+        
+    }
+
+}
